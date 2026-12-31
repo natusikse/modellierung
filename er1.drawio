@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Страница-1" id="x9odTypEd1QZYZUZZ_eM">
-    <mxGraphModel dx="1935" dy="964" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="4235" dy="2965" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -206,6 +206,9 @@
         </mxCell>
         <mxCell id="lWsIDBQ3QpLFdEoJFQle-56" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="&lt;u&gt;Platznummer&lt;/u&gt;" vertex="1">
           <mxGeometry height="45" width="180" x="120" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="U5P50qX7fVRQ-WHVNBPW-3" parent="1" style="text;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1B1F24;" value="&lt;h1 style=&quot;text-align: justify;&quot;&gt;&lt;b&gt;Ein Verleih hat mehrere Stationen. Jede Station hat eine eindeutige Nummer und eine Adresse (Straße, PLZ, Ort). Jedes Fahrrad hat eine eindeutige Rahmennummer und ein Modell und gehört zu genau einer Station. Einer Station können beliebig viele Fahrräder gehören. E-Bikes sind spezielle Fahrräder mit einer Akkukapazität. Kunden haben eine Kundennummer, einen Namen und eine oder mehrere Telefonnummern. Kunden können Fahrräder reservieren. Ein Kunde kann mehrere Fahrräder reservieren, und ein Fahrrad kann von mehreren Kunden reserviert werden. Zu jeder Reservierung wird das Datum gespeichert. Jede Station hat nummerierte Stellplätze. Die Platznummer ist nur innerhalb der Station eindeutig.&lt;/b&gt;&lt;/h1&gt;" vertex="1">
+          <mxGeometry height="432.5" width="930" x="-790" y="17.5" as="geometry" />
         </mxCell>
         <mxCell id="U5P50qX7fVRQ-WHVNBPW-1" connectable="0" parent="0" value="Korrektur" />
         <mxCell id="korr-1" edge="1" parent="U5P50qX7fVRQ-WHVNBPW-1" style="endArrow=none;html=1;strokeColor=light-dark(#E00000,#FF4A3D);strokeWidth=2;strokeWidth=3;" value="">
