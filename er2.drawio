@@ -1,0 +1,13 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Kino" id="er2-kino">
+    <mxGraphModel dx="1080" dy="940" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="aufgabe" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontSize=14;fontColor=#1B1F24;" value="&lt;b style=&quot;font-size:18px&quot;&gt;ER-Diagramm: Kino&lt;/b&gt;&lt;p style=&quot;margin:10px 0 0 0&quot;&gt;Ein Kino hat eine eindeutige Kinonummer, einen Namen und eine Adresse (Straße, PLZ, Ort). Jedes Kino hat mindestens einen Saal. Jeder Saal gehört zu genau einem Kino. Die Saalnummer ist nur innerhalb des Kinos eindeutig. Zu jedem Saal wird die Anzahl der Plätze gespeichert.&lt;/p&gt;&lt;p style=&quot;margin:10px 0 0 0&quot;&gt;Ein Film hat eine eindeutige Filmnummer, einen Titel und ein oder mehrere Genres. 3D-Filme sind spezielle Filme mit einem Brillentyp. In einem Saal können mehrere Filme laufen, und ein Film kann in mehreren Sälen laufen. Es wird gespeichert, seit wann ein Film in einem Saal läuft.&lt;/p&gt;&lt;p style=&quot;margin:10px 0 0 0&quot;&gt;Mitarbeiter haben eine eindeutige Personalnummer und einen Namen. Jeder Mitarbeiter arbeitet in genau einem Kino. In jedem Kino arbeitet mindestens ein Mitarbeiter. Ein Mitarbeiter kann mehrere andere Mitarbeiter leiten. Jeder Mitarbeiter hat höchstens einen Vorgesetzten.&lt;/p&gt;" vertex="1">
+          <mxGeometry x="-440" y="20" width="400" height="480" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
