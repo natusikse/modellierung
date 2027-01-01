@@ -467,6 +467,218 @@
         <mxCell id="korr-31" parent="QNnVYWd5Ncoyot4j0V-y-80" style="html=1;whiteSpace=wrap;strokeColor=light-dark(#E00000,#FF4A3D);fontColor=light-dark(#E00000,#FF4A3D);fillColor=none;strokeWidth=2;fontSize=13;text;align=left;verticalAlign=top;fontSize=13;strokeColor=none;spacing=10;" value="&lt;p style=&quot;margin:0 0 8px 0&quot;&gt;&lt;b&gt;4.&lt;/b&gt; &lt;b&gt;0..n у Kurs&lt;/b&gt; в «leitet» и «besuchen»: Lehrer и Schüler «&lt;b&gt;können&lt;/b&gt; mehrere Kurse…», значит, могут не иметь ни одного.&lt;/p&gt;&lt;p style=&quot;margin:0 0 8px 0&quot;&gt;&lt;b&gt;5.&lt;/b&gt; &lt;b&gt;0..1, а не 1&lt;/b&gt;: «&lt;b&gt;höchstens&lt;/b&gt; einen anderen Kurs als Voraussetzung», то есть может не быть ни одного. И у рекурсивной связи нужны роли: Voraussetzung и Folgekurs. Сама связь нарисована верно.&lt;/p&gt;&lt;p style=&quot;margin:0 0 8px 0&quot;&gt;&lt;b&gt;6.&lt;/b&gt; &lt;b&gt;Вершина треугольника смотрит на общий тип&lt;/b&gt; Person, подтипы Lehrer и Schüler стоят у основания.&lt;/p&gt;&lt;p style=&quot;margin:0 0 8px 0&quot;&gt;&lt;b&gt;7.&lt;/b&gt; &lt;b&gt;Две точки&lt;/b&gt;: 1..n, а не 1...n. Кроме того, это число относится к «arbeitet», поэтому его место у линии «arbeitet», а не у линии к «ist».&lt;/p&gt;" vertex="1">
           <mxGeometry height="300" width="500" x="935" y="640" as="geometry" />
         </mxCell>
+        <mxCell id="QNnVYWd5Ncoyot4j0V-y-81" parent="0" value="Lösung" />
+        <mxCell id="loes-1" parent="QNnVYWd5Ncoyot4j0V-y-81" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=18;fontColor=#1B1F24;" value="&lt;b&gt;ER-Diagramm Musikschule (korrigiert)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="500" x="1890" y="12" as="geometry" />
+        </mxCell>
+        <mxCell id="loes-2" parent="QNnVYWd5Ncoyot4j0V-y-81" style="html=1;whiteSpace=wrap;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Musikschule" vertex="1">
+          <mxGeometry height="50" width="120" x="2090" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="loes-3" parent="QNnVYWd5Ncoyot4j0V-y-81" style="html=1;whiteSpace=wrap;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;ellipse;" value="&lt;u&gt;Schulnummer&lt;/u&gt;" vertex="1">
+          <mxGeometry height="36" width="120" x="1900" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="loes-4" parent="QNnVYWd5Ncoyot4j0V-y-81" style="html=1;whiteSpace=wrap;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;ellipse;" value="Name" vertex="1">
+          <mxGeometry height="36" width="100" x="2100" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="loes-5" parent="QNnVYWd5Ncoyot4j0V-y-81" style="html=1;whiteSpace=wrap;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;ellipse;shape=doubleEllipse;" value="E-Mail" vertex="1">
+          <mxGeometry height="42" width="110" x="1900" y="165" as="geometry" />
+        </mxCell>
+        <mxCell id="loes-6" parent="QNnVYWd5Ncoyot4j0V-y-81" style="html=1;whiteSpace=wrap;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;rhombus;double=1;" value="hat" vertex="1">
+          <mxGeometry height="64" width="120" x="2310" y="143" as="geometry" />
+        </mxCell>
+        <mxCell id="loes-7" parent="QNnVYWd5Ncoyot4j0V-y-81" style="html=1;whiteSpace=wrap;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;shape=ext;double=1;" value="Raum" vertex="1">
+          <mxGeometry height="50" width="120" x="2540" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="loes-8" parent="QNnVYWd5Ncoyot4j0V-y-81" style="html=1;whiteSpace=wrap;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;ellipse;" value="&lt;span style=&quot;border-bottom:1px dashed;&quot;&gt;Raumnummer&lt;/span&gt;" vertex="1">
+          <mxGeometry height="36" width="120" x="2730" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="loes-9" parent="QNnVYWd5Ncoyot4j0V-y-81" style="html=1;whiteSpace=wrap;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;ellipse;" value="Fläche" vertex="1">
+          <mxGeometry height="36" width="90" x="2730" y="195" as="geometry" />
+        </mxCell>
+        <mxCell id="loes-10" parent="QNnVYWd5Ncoyot4j0V-y-81" style="html=1;whiteSpace=wrap;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;rhombus;" value="arbeitet an" vertex="1">
+          <mxGeometry height="64" width="130" x="2085" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="loes-11" parent="QNnVYWd5Ncoyot4j0V-y-81" style="html=1;whiteSpace=wrap;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Lehrer" vertex="1">
+          <mxGeometry height="50" width="120" x="2090" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="loes-12" parent="QNnVYWd5Ncoyot4j0V-y-81" style="html=1;whiteSpace=wrap;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;ellipse;" value="Gehalt" vertex="1">
+          <mxGeometry height="36" width="90" x="1920" y="427" as="geometry" />
+        </mxCell>
+        <mxCell id="loes-13" parent="QNnVYWd5Ncoyot4j0V-y-81" style="html=1;whiteSpace=wrap;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;rhombus;" value="leitet" vertex="1">
+          <mxGeometry height="64" width="130" x="2305" y="413" as="geometry" />
+        </mxCell>
+        <mxCell id="loes-14" parent="QNnVYWd5Ncoyot4j0V-y-81" style="html=1;whiteSpace=wrap;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Kurs" vertex="1">
+          <mxGeometry height="50" width="120" x="2540" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="loes-15" parent="QNnVYWd5Ncoyot4j0V-y-81" style="html=1;whiteSpace=wrap;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;ellipse;" value="&lt;u&gt;Kursnummer&lt;/u&gt;" vertex="1">
+          <mxGeometry height="36" width="120" x="2730" y="385" as="geometry" />
+        </mxCell>
+        <mxCell id="loes-16" parent="QNnVYWd5Ncoyot4j0V-y-81" style="html=1;whiteSpace=wrap;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;ellipse;" value="Titel" vertex="1">
+          <mxGeometry height="36" width="90" x="2730" y="455" as="geometry" />
+        </mxCell>
+        <mxCell id="loes-17" parent="QNnVYWd5Ncoyot4j0V-y-81" style="html=1;whiteSpace=wrap;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;rhombus;" value="ist Voraussetzung" vertex="1">
+          <mxGeometry height="64" width="190" x="2505" y="265" as="geometry" />
+        </mxCell>
+        <mxCell id="loes-18" parent="QNnVYWd5Ncoyot4j0V-y-81" style="html=1;whiteSpace=wrap;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;rhombus;" value="besuchen" vertex="1">
+          <mxGeometry height="64" width="130" x="2535" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="loes-19" parent="QNnVYWd5Ncoyot4j0V-y-81" style="html=1;whiteSpace=wrap;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;ellipse;" value="Anmeldedatum" vertex="1">
+          <mxGeometry height="36" width="120" x="2730" y="574" as="geometry" />
+        </mxCell>
+        <mxCell id="loes-20" parent="QNnVYWd5Ncoyot4j0V-y-81" style="html=1;whiteSpace=wrap;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Schüler" vertex="1">
+          <mxGeometry height="50" width="120" x="2540" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="loes-21" parent="QNnVYWd5Ncoyot4j0V-y-81" style="html=1;whiteSpace=wrap;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;ellipse;" value="Eintrittsdatum" vertex="1">
+          <mxGeometry height="36" width="120" x="2730" y="707" as="geometry" />
+        </mxCell>
+        <mxCell id="loes-22" parent="QNnVYWd5Ncoyot4j0V-y-81" style="html=1;whiteSpace=wrap;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;triangle;direction=south;spacingBottom=14;" value="ist" vertex="1">
+          <mxGeometry height="50" width="90" x="2105" y="575" as="geometry" />
+        </mxCell>
+        <mxCell id="loes-23" parent="QNnVYWd5Ncoyot4j0V-y-81" style="html=1;whiteSpace=wrap;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Person" vertex="1">
+          <mxGeometry height="50" width="120" x="2090" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="loes-24" parent="QNnVYWd5Ncoyot4j0V-y-81" style="html=1;whiteSpace=wrap;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;ellipse;" value="&lt;u&gt;Personennummer&lt;/u&gt;" vertex="1">
+          <mxGeometry height="36" width="140" x="1895" y="655" as="geometry" />
+        </mxCell>
+        <mxCell id="loes-25" parent="QNnVYWd5Ncoyot4j0V-y-81" style="html=1;whiteSpace=wrap;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;ellipse;" value="Name" vertex="1">
+          <mxGeometry height="36" width="90" x="1915" y="707" as="geometry" />
+        </mxCell>
+        <mxCell id="loes-26" parent="QNnVYWd5Ncoyot4j0V-y-81" style="html=1;whiteSpace=wrap;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;ellipse;" value="Geburtsdatum" vertex="1">
+          <mxGeometry height="36" width="130" x="1895" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="loes-27" parent="QNnVYWd5Ncoyot4j0V-y-81" style="html=1;whiteSpace=wrap;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;ellipse;dashed=1;" value="Alter" vertex="1">
+          <mxGeometry height="36" width="90" x="2105" y="800" as="geometry" />
+        </mxCell>
+        <mxCell id="loes-28" edge="1" parent="QNnVYWd5Ncoyot4j0V-y-81" source="loes-2" style="endArrow=none;html=1;rounded=0;strokeColor=#8A94A6;strokeWidth=1.25;" target="loes-3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="loes-29" edge="1" parent="QNnVYWd5Ncoyot4j0V-y-81" source="loes-2" style="endArrow=none;html=1;rounded=0;strokeColor=#8A94A6;strokeWidth=1.25;" target="loes-4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="loes-30" edge="1" parent="QNnVYWd5Ncoyot4j0V-y-81" source="loes-2" style="endArrow=none;html=1;rounded=0;strokeColor=#8A94A6;strokeWidth=1.25;" target="loes-5" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="loes-31" edge="1" parent="QNnVYWd5Ncoyot4j0V-y-81" source="loes-2" style="endArrow=none;html=1;rounded=0;strokeColor=#8A94A6;strokeWidth=1.25;" target="loes-6" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="loes-32" edge="1" parent="QNnVYWd5Ncoyot4j0V-y-81" source="loes-6" style="endArrow=none;html=1;rounded=0;strokeColor=#8A94A6;strokeWidth=1.25;" target="loes-7" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="loes-33" edge="1" parent="QNnVYWd5Ncoyot4j0V-y-81" source="loes-7" style="endArrow=none;html=1;rounded=0;strokeColor=#8A94A6;strokeWidth=1.25;" target="loes-8" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="loes-34" edge="1" parent="QNnVYWd5Ncoyot4j0V-y-81" source="loes-7" style="endArrow=none;html=1;rounded=0;strokeColor=#8A94A6;strokeWidth=1.25;" target="loes-9" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="loes-35" edge="1" parent="QNnVYWd5Ncoyot4j0V-y-81" source="loes-2" style="endArrow=none;html=1;rounded=0;strokeColor=#8A94A6;strokeWidth=1.25;" target="loes-10" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="loes-36" edge="1" parent="QNnVYWd5Ncoyot4j0V-y-81" source="loes-10" style="endArrow=none;html=1;rounded=0;strokeColor=#8A94A6;strokeWidth=1.25;" target="loes-11" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="loes-37" edge="1" parent="QNnVYWd5Ncoyot4j0V-y-81" source="loes-11" style="endArrow=none;html=1;rounded=0;strokeColor=#8A94A6;strokeWidth=1.25;" target="loes-12" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="loes-38" edge="1" parent="QNnVYWd5Ncoyot4j0V-y-81" source="loes-11" style="endArrow=none;html=1;rounded=0;strokeColor=#8A94A6;strokeWidth=1.25;" target="loes-13" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="loes-39" edge="1" parent="QNnVYWd5Ncoyot4j0V-y-81" source="loes-13" style="endArrow=none;html=1;rounded=0;strokeColor=#8A94A6;strokeWidth=1.25;" target="loes-14" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="loes-40" edge="1" parent="QNnVYWd5Ncoyot4j0V-y-81" source="loes-14" style="endArrow=none;html=1;rounded=0;strokeColor=#8A94A6;strokeWidth=1.25;" target="loes-15" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="loes-41" edge="1" parent="QNnVYWd5Ncoyot4j0V-y-81" source="loes-14" style="endArrow=none;html=1;rounded=0;strokeColor=#8A94A6;strokeWidth=1.25;" target="loes-16" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="loes-42" edge="1" parent="QNnVYWd5Ncoyot4j0V-y-81" source="loes-14" style="endArrow=none;html=1;rounded=0;strokeColor=#8A94A6;strokeWidth=1.25;" target="loes-18" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="loes-43" edge="1" parent="QNnVYWd5Ncoyot4j0V-y-81" source="loes-18" style="endArrow=none;html=1;rounded=0;strokeColor=#8A94A6;strokeWidth=1.25;" target="loes-19" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="loes-44" edge="1" parent="QNnVYWd5Ncoyot4j0V-y-81" source="loes-18" style="endArrow=none;html=1;rounded=0;strokeColor=#8A94A6;strokeWidth=1.25;" target="loes-20" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="loes-45" edge="1" parent="QNnVYWd5Ncoyot4j0V-y-81" source="loes-20" style="endArrow=none;html=1;rounded=0;strokeColor=#8A94A6;strokeWidth=1.25;" target="loes-21" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="loes-46" edge="1" parent="QNnVYWd5Ncoyot4j0V-y-81" source="loes-11" style="endArrow=none;html=1;rounded=0;strokeColor=#8A94A6;strokeWidth=1.25;" target="loes-22" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="loes-47" edge="1" parent="QNnVYWd5Ncoyot4j0V-y-81" source="loes-22" style="endArrow=none;html=1;rounded=0;strokeColor=#8A94A6;strokeWidth=1.25;" target="loes-23" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="loes-48" edge="1" parent="QNnVYWd5Ncoyot4j0V-y-81" source="loes-23" style="endArrow=none;html=1;rounded=0;strokeColor=#8A94A6;strokeWidth=1.25;" target="loes-24" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="loes-49" edge="1" parent="QNnVYWd5Ncoyot4j0V-y-81" source="loes-23" style="endArrow=none;html=1;rounded=0;strokeColor=#8A94A6;strokeWidth=1.25;" target="loes-25" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="loes-50" edge="1" parent="QNnVYWd5Ncoyot4j0V-y-81" source="loes-23" style="endArrow=none;html=1;rounded=0;strokeColor=#8A94A6;strokeWidth=1.25;" target="loes-26" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="loes-51" edge="1" parent="QNnVYWd5Ncoyot4j0V-y-81" source="loes-23" style="endArrow=none;html=1;rounded=0;strokeColor=#8A94A6;strokeWidth=1.25;" target="loes-27" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="loes-52" edge="1" parent="QNnVYWd5Ncoyot4j0V-y-81" source="loes-14" style="endArrow=none;html=1;rounded=0;strokeColor=#8A94A6;strokeWidth=1.25;exitX=0.25;exitY=0;entryX=0;entryY=0.5;" target="loes-17" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2570" y="370" />
+              <mxPoint x="2470" y="370" />
+              <mxPoint x="2470" y="297" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="loes-53" edge="1" parent="QNnVYWd5Ncoyot4j0V-y-81" source="loes-14" style="endArrow=none;html=1;rounded=0;strokeColor=#8A94A6;strokeWidth=1.25;exitX=0.75;exitY=0;entryX=1;entryY=0.5;" target="loes-17" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2630" y="370" />
+              <mxPoint x="2720" y="370" />
+              <mxPoint x="2720" y="297" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="loes-54" edge="1" parent="QNnVYWd5Ncoyot4j0V-y-81" style="endArrow=none;html=1;rounded=0;strokeColor=#8A94A6;strokeWidth=1.25;entryX=0;entryY=0.5;" target="loes-20" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2180" y="540" />
+              <mxPoint x="2460" y="540" />
+              <mxPoint x="2460" y="725" />
+            </Array>
+            <mxPoint x="2180" y="575" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="loes-55" parent="QNnVYWd5Ncoyot4j0V-y-81" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=15;fontColor=#1B1F24;" value="1" vertex="1">
+          <mxGeometry height="20" width="40" x="2210" y="152" as="geometry" />
+        </mxCell>
+        <mxCell id="loes-56" parent="QNnVYWd5Ncoyot4j0V-y-81" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=15;fontColor=#1B1F24;" value="1..n" vertex="1">
+          <mxGeometry height="20" width="40" x="2495" y="152" as="geometry" />
+        </mxCell>
+        <mxCell id="loes-57" parent="QNnVYWd5Ncoyot4j0V-y-81" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=15;fontColor=#1B1F24;" value="1" vertex="1">
+          <mxGeometry height="20" width="40" x="2147" y="207" as="geometry" />
+        </mxCell>
+        <mxCell id="loes-58" parent="QNnVYWd5Ncoyot4j0V-y-81" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=15;fontColor=#1B1F24;" value="1..n" vertex="1">
+          <mxGeometry height="20" width="40" x="2155" y="393" as="geometry" />
+        </mxCell>
+        <mxCell id="loes-59" parent="QNnVYWd5Ncoyot4j0V-y-81" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=15;fontColor=#1B1F24;" value="1" vertex="1">
+          <mxGeometry height="20" width="40" x="2210" y="422" as="geometry" />
+        </mxCell>
+        <mxCell id="loes-60" parent="QNnVYWd5Ncoyot4j0V-y-81" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=15;fontColor=#1B1F24;" value="0..n" vertex="1">
+          <mxGeometry height="20" width="40" x="2495" y="422" as="geometry" />
+        </mxCell>
+        <mxCell id="loes-61" parent="QNnVYWd5Ncoyot4j0V-y-81" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=15;fontColor=#1B1F24;" value="0..n" vertex="1">
+          <mxGeometry height="20" width="40" x="2607" y="477" as="geometry" />
+        </mxCell>
+        <mxCell id="loes-62" parent="QNnVYWd5Ncoyot4j0V-y-81" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=15;fontColor=#1B1F24;" value="1..n" vertex="1">
+          <mxGeometry height="20" width="40" x="2607" y="674" as="geometry" />
+        </mxCell>
+        <mxCell id="loes-63" parent="QNnVYWd5Ncoyot4j0V-y-81" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontSize=13;fontColor=#1B1F24;" value="0..1&lt;br&gt;Voraussetzung" vertex="1">
+          <mxGeometry height="38" width="114" x="2350" y="315" as="geometry" />
+        </mxCell>
+        <mxCell id="loes-64" parent="QNnVYWd5Ncoyot4j0V-y-81" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=13;fontColor=#1B1F24;" value="0..n&lt;br&gt;Folgekurs" vertex="1">
+          <mxGeometry height="38" width="100" x="2727" y="312" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
